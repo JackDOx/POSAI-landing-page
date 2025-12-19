@@ -4,7 +4,7 @@ const path = require("path");
 const app = express();
 const PORT = process.env.PORT || 5050;
 
-const publicDir = path.join(__dirname, "public");
+const publicDir = path.join(__dirname, "");
 
 // Serve everything in /public
 app.use(express.static(publicDir));

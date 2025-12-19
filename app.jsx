@@ -582,7 +582,7 @@ function App() {
             <div className="kicker">How it runs</div>
             <h2 className="sectionTitle">Infrastructure</h2>
             <p className="sectionSub">
-              Drop your Draw.io export in <span className="mono">/public/infra/posai-infra.svg</span> and it will render here.
+              All the services are hosted on AWS cloud in a distributed architecture.
             </p>
           </div>
 
@@ -639,7 +639,7 @@ function App() {
                 <span className="brandName">POSAI</span>
               </div>
               <div className="footerText">
-                Landing page mode: <span className="mono">standalone</span>. Looks like a startup anyway.
+                This is the project <span className="mono">demo</span>landing page. Real project can be installed via Shopify App Store.
               </div>
             </div>
             <button className="btn btnPrimary" onClick={() => scrollToId("top")}>
