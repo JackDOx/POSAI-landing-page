@@ -540,7 +540,7 @@ function App() {
             </a></div>
             <h2 className="sectionTitle">Features</h2>
             <p className="sectionSub">
-              You want “wow” in under 30 seconds. These blocks are built for that.
+              What can it do? Shopify's built in Recommender System (Search and Discovery app) only provides basic product recommendations based on simple rules. POSAI goes beyond that with AI-powered item–item learning and smart upsell placement.
             </p>
           </div>
 
@@ -639,7 +639,7 @@ function App() {
                 <span className="brandName">POSAI</span>
               </div>
               <div className="footerText">
-                This is the project <span className="mono">demo</span>landing page. Real project can be installed via Shopify App Store.
+                This is the project <span className="mono">demo</span> landing page. Real project can be installed via Shopify App Store.
               </div>
             </div>
             <button className="btn btnPrimary" onClick={() => scrollToId("top")}>
