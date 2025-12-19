@@ -314,7 +314,7 @@ function App() {
   const progress = useScrollProgress();
 
   const DRAWIO_EMBED_URL = ""; // optional
-  const INFRA_IMAGE_SRC = "/media/POSAI-Infras.drawio.svg";
+  const INFRA_IMAGE_SRC = "./media/POSAI-Infras.drawio.svg";
 
   const FEATURES = useMemo(
     () => [
@@ -325,7 +325,7 @@ function App() {
         desc:
           "A POS UI Extension, where cashiers see AI-powered upsell recommendations with just one click.",
         bullets: ["Built with Polaris UI Components", "Add item to the cart with just one button", "Send analytics to analytics servie"],
-        media: "/media/POS-Recommend2.gif",
+        media: "./media/POS-Recommend2.gif",
         tone: "toneA",
       },
       {
@@ -335,7 +335,7 @@ function App() {
         desc:
           "Details in depth analytics dashboard for shop owners to track app's upsell performance and outcomes.",
         bullets: ["Built with Polaris UI Components", "Charts and graphs", "Real-time analytics"],
-        media: "/media/POS-analytics.gif",
+        media: "./media/POS-analytics.gif",
         tone: "toneA",
       },
       {
@@ -345,7 +345,7 @@ function App() {
         desc:
           "A small UI Extension for Shopify Checkout, where customers see AI-powered upsell recommendations during checkout.",
         bullets: ["Automatically fetch recommended products", "Single click add to cart"],
-        media: "/media/POS-checkout.gif",
+        media: "./media/POS-checkout.gif",
         tone: "toneA",
       },
       {
@@ -355,7 +355,7 @@ function App() {
         desc:
           "A section on the product page, where customers see AI-powered upsell recommendations based on the product they are viewing.",
         bullets: ["Automatically fetch recommended products", "Single click add to cart"],
-        media: "/media/POS-frequently.gif",
+        media: "./media/POS-frequently.gif",
         tone: "toneA",
       },
       {
@@ -365,7 +365,7 @@ function App() {
         desc:
           "Build item–item signals from historical orders and auto-select the best metric via offline evaluation.",
         bullets: ["Basket construction from orders", "Co-occurrence + similarity scoring", "Offline eval for metric choice"],
-        media: "/media/POS-code.gif",
+        media: "./media/POS-code.gif",
         tone: "toneB",
       },
       {
@@ -375,7 +375,7 @@ function App() {
         desc:
           "Ingest products + orders, normalize variants, and keep data fresh for re-training and serving.",
         bullets: ["Shopify Admin API ingestion", "Idempotent ETL (safe re-runs)", "Prisma + Postgres storage"],
-        media: "/media/POS-code.gif",
+        media: "./media/POS-code.gif",
         tone: "toneC",
       }
     ],
@@ -536,7 +536,7 @@ function App() {
               aria-label="Open GitHub repo"
               title="GitHub"
             >
-              <img className="navIcon" src="/icons/github-logo.png" alt="GitHub" />
+              <img className="navIcon" src="./icons/github-logo.png" alt="GitHub" />
             </a></div>
             <h2 className="sectionTitle">Features</h2>
             <p className="sectionSub">
